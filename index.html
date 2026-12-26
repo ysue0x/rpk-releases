@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ysue0x 手表应用下载中心</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: #0d1117; color: #e6edf3; min-height: 100vh; padding: 48px 20px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 28px; margin-bottom: 8px; }
+  .sub { color: #8b949e; margin-bottom: 32px; line-height: 1.6; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 14px; padding: 24px; margin-bottom: 20px; }
+  .card h2 { font-size: 21px; margin-bottom: 6px; display: flex; align-items: center; justify-content: space-between; }
+  .tag { font-size: 12px; background: #1f6feb33; color: #58a6ff; border: 1px solid #1f6feb66; padding: 3px 10px; border-radius: 20px; font-weight: normal; }
+  .desc { color: #adbac7; font-size: 14px; line-height: 1.7; margin: 10px 0 16px; }
+  .meta { font-size: 12px; color: #768390; margin-bottom: 16px; }
+  a.btn { display: inline-block; background: #238636; color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; padding: 10px 20px; border-radius: 8px; margin-right: 10px; }
+  a.btn:hover { background: #2ea043; }
+  a.btn.alt { background: #21262d; border: 1px solid #30363d; }
+  .help { margin-top: 32px; background: #161b22; border: 1px solid #30363d; border-radius: 14px; padding: 20px 24px; font-size: 14px; color: #adbac7; line-height: 1.9; }
+  .help h3 { color: #e6edf3; font-size: 16px; margin-bottom: 8px; }
+  code { background: #0d1117; padding: 2px 6px; border-radius: 4px; font-size: 13px; color: #79c0ff; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>⌚ vivo 蓝河手表应用下载</h1>
+  <p class="sub">这里只提供打包好的安装包（<code>.rpk</code>），项目源码均已闭源。所有发布版本也可在右侧/下方 Releases 页面查看。</p>
+
+  <div class="card">
+    <h2>五子棋 <span class="tag">v1.0.1</span></h2>
+    <div class="desc">蓝河手表五子棋：支持人机对战、双人同屏，以及蓝牙双人对战（拖动选点、抬手落子、支持表冠旋转选点与长按悔棋）。</div>
+    <div class="meta">包名：<code>com.watch.gomoku</code> · 版本：1.0.1 (debug 签名) · 适配圆表 / 方表</div>
+    <a class="btn" href="https://github.com/ysue0x/rpk-releases/releases/download/v1.0.1/gomoku-v1.0.1.rpk">下载安装包 (.rpk)</a>
+    <a class="btn alt" href="https://github.com/ysue0x/rpk-releases/releases">全部历史版本 (Releases)</a>
+  </div>
+
+  <div class="help">
+    <h3>如何安装到手表？</h3>
+    1. 手机安装 vivo 手表应用安装助手 <b>OrbitV（蓝河助手）</b>，并确保手表已与手机蓝牙配对。<br>
+    2. 在 OrbitV 中选择 <b>「本地安装」</b>（不是“扩展程序”）。<br>
+    3. 选择下载好的 <code>.rpk</code> 文件，推送到手表安装。<br>
+    <span style="color:#8b949e;font-size:13px">提示：安装包使用官方调试证书签名（debug），部分固件若校验严格可能会拒绝安装，属于正常现象。</span>
+  </div>
+</div>
+</body>
+</html>
